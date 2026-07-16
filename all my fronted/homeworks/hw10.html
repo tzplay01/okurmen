@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration</title>
+    <style>
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: center;
+        }
+        label{
+            font-family: cursive;
+        }
+        .label1{
+            color: red;
+        }
+        .label2{
+            color:green;
+        }
+        .label3{
+            color: yellow;
+        }
+        .label4{
+            color: blue;
+        }
+        .label5{
+            color:orange;
+        }
+        body{
+            background-color: deepskyblue;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <label class="label1" for="text">Enter your name</label>
+        <input type="text" name="text" id="text">
+        <label class="label2" for="name">Enter your surname</label>
+        <input type="text" name="name" id="name">
+        <label class="label3" for="date">Please provide your date of brith</label>
+        <input type="date" name="date" id="date">
+        <label class="label4" for="mail">Enter your email</label>
+        <input type="email" name="mail" id="mail">
+        <label class="label5" for="code">Enter your password</label>
+        <input type="password" name="code" id="code">
+        <input style="color: darkgreen; font-size: medium; font-weight: 500; font-family: cursive; background-color: lightgreen;" type="submit" value="Sign up">
+    </form>
+</body>
+</html>

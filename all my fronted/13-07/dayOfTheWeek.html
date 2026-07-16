@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day of the week</title>
+     <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            gap: 10px;
+            background-color: aqua;
+        }
+        label{
+            color: green;
+            font-family: cursive;
+        }
+        button{
+            color: green;
+            background-color: lawngreen;
+            border-radius: 5px;
+            font-family: cursive;
+        }
+    </style>
+    <script>
+        function LearnTheDay(){
+            let day = Number(document.getElementById("day").value)
+            if (day == 1){
+                alert("Monday")
+            }
+            if (day == 2){
+                alert("Tuesday")
+            }
+            if (day == 3){
+                alert("Wednesday")
+            }
+            if (day == 4){
+                alert("thursday")
+            }
+            if (day == 5){
+                alert("Friday")
+            }
+            if (day == 6){
+                alert("Saturday")
+            }
+            if (day == 7){
+                alert("Sunday")
+            }
+            if (day > 7){
+                alert("This day does not exist")
+            }
+        }
+    </script>
+</head>
+<body>
+    <label for="day">Enter day of the week</label>
+    <input type="number" name="day" id="day">
+    <button onclick="LearnTheDay()">Learn the day</button>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>slide show</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background-color: aqua;
+        }
+        .container{
+            border: 2px solid greenyellow;
+            width: 150vh;
+            height: 75vh;
+            margin-bottom: 20px;
+            background-color: burlywood;
+        }
+        .container img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        button{
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 25px; 
+            height: 100px;
+            width: 170px;
+            font-size: xx-large;
+            color: green;
+            background-color: lightgreen;
+            border: 3px solid darkgreen;
+        }
+    </style>
+    <script>
+        let active = 0;
+        let images = [
+        "https://picsum.photos/id/41/367/267",
+        "https://picsum.photos/id/20/400/300",
+        "https://picsum.photos/id/30/400/300",
+        "https://picsum.photos/id/40/400/300",
+        "https://picsum.photos/id/50/400/300",
+        "https://picsum.photos/id/60/400/300",
+        "https://picsum.photos/id/70/400/300",
+        "https://picsum.photos/id/80/400/300",
+        "https://picsum.photos/id/90/400/300",
+        "https://picsum.photos/id/100/400/300"
+        ];
+        function next(){
+            active = active + 1;
+            if(active == images.length){
+                active = 0;
+            }
+            document.getElementById("slide").src = images[active];
+        }
+        function back(){
+            active = active - 1;
+            if(active < 0){
+                active = images.length - 1;
+            }
+            document.getElementById("slide").src = images[active];
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <img id="slide" src="1.jpg">
+    </div>
+    <div>
+        <button onclick="back()">Алдыга</button>
+        <button onclick="next()">Артка</button>
+    </div>
+</body>
+</html>

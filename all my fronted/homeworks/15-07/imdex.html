@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <style>
+        img {
+            display: block;
+            height: 80vh;
+            border: 1px solid black;
+            border-radius: 10px;
+        }
+        .next{
+            float: right;
+            margin-top: 5px;
+        }
+
+    </style>
+    <script>
+        let images =[
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNhdSxPPd8u8wAEUve6-zQSzac0DqqKuf9rMffkvGJJQ&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoSHa5D6__ZV8pL-_xX9ecS6OiGPeLOU2fmThJLlgPow&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX9wqEzj4sluR-Svs35_t53PUXiGTBK5RxlamSF7ktHQ&s=10",
+        ]
+        let active=0
+        function next(){
+            let kaldyk =active %3
+            document.getElementById("slide").src =images[kaldyk]
+            active = active+1
+        }
+        function back(){
+            let kaldyk =(active %3 +2)
+            document.getElementById("slide").src =images[kaldyk]
+            active =active-1
+        }
+    </script>
+</head>
+<body>
+    <img alt="сурот" id="slide">
+    <button onclick="next()" class="next">Next image</button>
+    <button onclick="back()" class="back">Prev image</button>
+</body>
+</html>
+<!-- https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNhdSxPPd8u8wAEUve6-zQSzac0DqqKuf9rMffkvGJJQ&s=10
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8KMBj_N8wN1pFHwOvFKw_0znVCt0F0YoaL9hShsC7QQ&s=10
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo3x-UiqcQPPf7ZyCI7VgXM03vGOCAmP3xsQtLw9jALw&s=10 -->

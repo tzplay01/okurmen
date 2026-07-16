@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <style>
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            text-align: center;
+        }
+        label{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;margin-top: 10px;
+        }
+        .label1{
+            color: darkgreen;
+        }
+        .label2{
+            color: darkred;
+        }
+        body{
+            background-color: linen;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <label class="label1" for="login">Enter your email</label>
+        <input type="email" name="login" id="login">
+        <label class="label2" for="log">Enter your password</label>
+        <input type="password" name="log" id="log">
+        <button style= "font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: darkblue; background-color: lightblue;" type="submit" >Login</button>
+    </form>
+</body>
+</html>

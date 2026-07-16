@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let start=0
+        function plus(){
+            let value = document.getElementById("numbertwo").value
+            start=start+ Number(value)
+            document.getElementById("number").innerText=start
+        }
+        function minus(){
+            let value = document.getElementById("numbertwo").value
+            start=start-Number(value)
+            document.getElementById("number").innerText=start
+        }
+        function multiplyBYtwo(){
+            let value = document.getElementById("numbertwo").value
+            start=start * Number(value)
+            document.getElementById("number").innerText=start
+        }
+        function divideByTwo(){
+            let value = document.getElementById("numbertwo").value
+            start=start / Number(value)
+            document.getElementById("number").innerText=start
+        }
+    </script>
+</head>
+<body>
+    <h1 id="number">0</h1>
+    <input type="number" name="number" id="numbertwo" value="0">
+    <button id="plus" onclick="plus()">+</button>
+    <button id="minus" onclick="minus()">-</button>
+    <button id="double" onclick="multiplyBYtwo()">x2</button>
+    <button id="divide" onclick="divideByTwo()">:2</button>
+</body>
+</html>

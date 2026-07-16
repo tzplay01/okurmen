@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <style>
+        .dark{
+            background-color: black;
+            color:white;
+        }
+        #counter{
+            padding: 5px;
+            border: 2px solid green;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="dark" id="toggle" onclick="toggle()">Counter</h1>
+    <h2 class="dark" id="counter" onclick="count()">0</h2>
+    <script>
+        let start=0
+        function count(){
+            document.getElementById("counter").innerText=start
+            start=start-1
+        }
+        let isDark=true
+        function toggle(){ 
+            if(isDark){  document.getElementById("toggle").classList.remove("dark")
+                isDark=false
+            }
+            else{
+                document.getElementById("toggle").classList.add("dark")
+            }
+        }
+    </script>
+</body>
+</html>

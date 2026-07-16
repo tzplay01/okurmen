@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Svetofor</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+
+        }
+        .container {
+            border: 2px solid black;
+            height: 75vh;
+            width: 300px;
+           
+        }
+        .red{
+            height: 25vh;
+            width: 300px;
+            background-color: red;
+             opacity: 0.5;
+        }
+        .yellow{
+            height: 25vh;
+            width: 300px;
+            background-color: yellow;
+             opacity: 0.5;
+        }
+        .green{
+            height: 25vh;
+            width: 300px;
+            background-color: green;
+             opacity: 0.5;
+        }
+        .active{
+            opacity: 1;
+        }
+        
+    </style>
+    <script>
+        let active = 0
+        function Svetofor(){
+            active = active +1;
+            let remainder = active % 3 
+            if (remainder ==1){
+                document.getElementById("green").
+                classList.remove("active")
+                document.getElementById("red").
+                classList.add("active")
+            }
+            if (remainder == 2){
+                document.getElementById("red").
+                classList.remove("active")
+                document.getElementById("yellow").
+                classList.add("active")
+            }
+            if (remainder ==0){
+                document.getElementById("yellow").
+                classList.remove("active")
+                document.getElementById("green").
+                classList.add("active")
+            }
+             
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+    <div  class="red " id="red"></div>
+    <div  class="yellow " id="yellow"></div>
+    <div  class="green" id="green"></div>
+    </div>
+    <button onclick="Svetofor()" >Switch</button>
+</body>
+</html>
